@@ -1,0 +1,1966 @@
+[
+  {
+    "id": 1,
+    "name": "Style Vibe",
+    "address": "ul. Marszałkowska 94, Warsaw",
+    "district": "Śródmieście",
+    "phone": "+48 111 222 333",
+    "website": "https://www.stylevibe.pl",
+    "services": [
+      "Highlights",
+      "Coloring",
+      "Facial"
+    ],
+    "priceRange": "$$",
+    "rating": 3.6,
+    "reviewCount": 42
+  },
+  {
+    "id": 2,
+    "name": "Studio Pixi",
+    "address": "ul. Nowy Świat 49, Warsaw",
+    "district": "Śródmieście",
+    "phone": "+48 602 883 391",
+    "website": null,
+    "services": [
+      "Acrylic Nails",
+      "Manicure",
+      "Gel Nails",
+      "Keratin Treatment",
+      "Toning",
+      "Eyelash Extensions",
+      "Eyebrow Shaping",
+      "Scalp Treatment"
+    ],
+    "priceRange": "$$$",
+    "rating": 4.5,
+    "reviewCount": 182
+  },
+  {
+    "id": 3,
+    "name": "Art Dune",
+    "address": "ul. Marszałkowska 110, Warsaw",
+    "district": "Śródmieście",
+    "phone": "+48 601 849 138",
+    "website": null,
+    "services": [
+      "Haircut",
+      "Scalp Treatment",
+      "Coloring",
+      "Balayage",
+      "Manicure",
+      "Gel Nails",
+      "Makeup"
+    ],
+    "priceRange": "$$$",
+    "rating": 3.4,
+    "reviewCount": 261
+  },
+  {
+    "id": 4,
+    "name": "Club Raya",
+    "address": "ul. Nowy Świat 97, Warsaw",
+    "district": "Śródmieście",
+    "phone": "+48 500 770 506",
+    "website": null,
+    "services": [
+      "Blow Dry",
+      "Hair Extensions",
+      "Makeup",
+      "Eyebrow Shaping",
+      "Keratin Treatment",
+      "Scalp Treatment"
+    ],
+    "priceRange": "$$",
+    "rating": 4.4,
+    "reviewCount": 464
+  },
+  {
+    "id": 5,
+    "name": "Beauty Luna",
+    "address": "ul. Świętokrzyska 21, Warsaw",
+    "district": "Śródmieście",
+    "phone": "+48 48 290 924",
+    "website": "https://www.beautyluna.pl",
+    "services": [
+      "Balayage",
+      "Blow Dry",
+      "Makeup",
+      "Acrylic Nails"
+    ],
+    "priceRange": "$$",
+    "rating": 4.8,
+    "reviewCount": 232
+  },
+  {
+    "id": 6,
+    "name": "Hair Jade",
+    "address": "ul. Nowy Świat 86, Warsaw",
+    "district": "Śródmieście",
+    "phone": "+48 601 585 247",
+    "website": "https://www.hairjade.pl",
+    "services": [
+      "Eyebrow Shaping",
+      "Pedicure",
+      "Hair Mask",
+      "Blow Dry"
+    ],
+    "priceRange": "$$",
+    "rating": 3.5,
+    "reviewCount": 452
+  },
+  {
+    "id": 7,
+    "name": "Club Nova",
+    "address": "ul. Chmielna 83, Warsaw",
+    "district": "Śródmieście",
+    "phone": "+48 48 136 676",
+    "website": "https://www.clubnova.pl",
+    "services": [
+      "Coloring",
+      "Manicure",
+      "Hair Mask",
+      "Pedicure",
+      "Blow Dry",
+      "Haircut",
+      "Keratin Treatment"
+    ],
+    "priceRange": "$$",
+    "rating": 3.9,
+    "reviewCount": 142
+  },
+  {
+    "id": 8,
+    "name": "Art Lux",
+    "address": "ul. Niepodległości 26, Warsaw",
+    "district": "Mokotów",
+    "phone": "+48 502 332 639",
+    "website": "https://www.artlux.pl",
+    "services": [
+      "Makeup",
+      "Haircut",
+      "Coloring",
+      "Manicure",
+      "Beard Trim"
+    ],
+    "priceRange": "$$",
+    "rating": 4.8,
+    "reviewCount": 66
+  },
+  {
+    "id": 9,
+    "name": "Look Orla",
+    "address": "ul. Wiśniowa 85, Warsaw",
+    "district": "Mokotów",
+    "phone": "+48 504 937 853",
+    "website": "https://www.lookorla.pl",
+    "services": [
+      "Highlights",
+      "Gel Nails",
+      "Makeup",
+      "Eyebrow Shaping",
+      "Scalp Treatment",
+      "Hair Mask",
+      "Manicure"
+    ],
+    "priceRange": "$$",
+    "rating": 4.2,
+    "reviewCount": 6
+  },
+  {
+    "id": 10,
+    "name": "Beauty Noor",
+    "address": "ul. Wiśniowa 105, Warsaw",
+    "district": "Mokotów",
+    "phone": "+48 500 773 416",
+    "website": null,
+    "services": [
+      "Hair Extensions",
+      "Manicure",
+      "Acrylic Nails",
+      "Facial",
+      "Hair Mask",
+      "Beard Trim",
+      "Eyelash Extensions"
+    ],
+    "priceRange": "$",
+    "rating": 4.3,
+    "reviewCount": 203
+  },
+  {
+    "id": 11,
+    "name": "Salon Pure",
+    "address": "ul. Puławska 91, Warsaw",
+    "district": "Mokotów",
+    "phone": "+48 505 569 511",
+    "website": null,
+    "services": [
+      "Eyelash Extensions",
+      "Haircut",
+      "Facial",
+      "Coloring",
+      "Toning"
+    ],
+    "priceRange": "$",
+    "rating": 4.8,
+    "reviewCount": 191
+  },
+  {
+    "id": 12,
+    "name": "Beauty Ruby",
+    "address": "ul. Niepodległości 3, Warsaw",
+    "district": "Mokotów",
+    "phone": "+48 500 916 672",
+    "website": null,
+    "services": [
+      "Haircut",
+      "Coloring",
+      "Pedicure",
+      "Makeup",
+      "Balayage",
+      "Keratin Treatment"
+    ],
+    "priceRange": "$",
+    "rating": 4.1,
+    "reviewCount": 215
+  },
+  {
+    "id": 13,
+    "name": "Club Aria",
+    "address": "ul. Niepodległości 11, Warsaw",
+    "district": "Mokotów",
+    "phone": "+48 503 172 455",
+    "website": "https://www.clubaria.pl",
+    "services": [
+      "Acrylic Nails",
+      "Manicure",
+      "Highlights",
+      "Eyebrow Shaping"
+    ],
+    "priceRange": "$",
+    "rating": 4.1,
+    "reviewCount": 265
+  },
+  {
+    "id": 14,
+    "name": "Club Fresh",
+    "address": "ul. Niepodległości 32, Warsaw",
+    "district": "Mokotów",
+    "phone": "+48 600 975 203",
+    "website": "https://www.clubfresh.pl",
+    "services": [
+      "Haircut",
+      "Balayage",
+      "Eyebrow Shaping",
+      "Hair Mask",
+      "Gel Nails",
+      "Makeup"
+    ],
+    "priceRange": "$$",
+    "rating": 3.6,
+    "reviewCount": 106
+  },
+  {
+    "id": 15,
+    "name": "Art Zen",
+    "address": "ul. Zwycięzców 59, Warsaw",
+    "district": "Praga-Południe",
+    "phone": "+48 501 765 116",
+    "website": "https://www.artzen.pl",
+    "services": [
+      "Eyelash Extensions",
+      "Hair Extensions",
+      "Highlights",
+      "Eyebrow Shaping",
+      "Facial",
+      "Gel Nails",
+      "Waxing"
+    ],
+    "priceRange": "$",
+    "rating": 4,
+    "reviewCount": 207
+  },
+  {
+    "id": 16,
+    "name": "Style Flair",
+    "address": "ul. Wiatraczna 45, Warsaw",
+    "district": "Praga-Południe",
+    "phone": "+48 48 842 939",
+    "website": "https://www.styleflair.pl",
+    "services": [
+      "Makeup",
+      "Eyelash Extensions",
+      "Beard Trim",
+      "Pedicure",
+      "Waxing",
+      "Highlights",
+      "Acrylic Nails"
+    ],
+    "priceRange": "$$$",
+    "rating": 3.4,
+    "reviewCount": 283
+  },
+  {
+    "id": 17,
+    "name": "Atelier Pure",
+    "address": "ul. Wiatraczna 19, Warsaw",
+    "district": "Praga-Południe",
+    "phone": "+48 501 891 403",
+    "website": null,
+    "services": [
+      "Balayage",
+      "Highlights",
+      "Gel Nails",
+      "Scalp Treatment",
+      "Beard Trim",
+      "Hair Mask",
+      "Manicure"
+    ],
+    "priceRange": "$$$",
+    "rating": 4.8,
+    "reviewCount": 407
+  },
+  {
+    "id": 18,
+    "name": "Glam Kali",
+    "address": "ul. Brechta 37, Warsaw",
+    "district": "Praga-Południe",
+    "phone": "+48 503 482 733",
+    "website": "https://www.glamkali.pl",
+    "services": [
+      "Manicure",
+      "Eyelash Extensions",
+      "Haircut",
+      "Facial",
+      "Coloring",
+      "Gel Nails"
+    ],
+    "priceRange": "$$",
+    "rating": 3.4,
+    "reviewCount": 378
+  },
+  {
+    "id": 19,
+    "name": "Glam Luna",
+    "address": "ul. Wiatraczna 95, Warsaw",
+    "district": "Praga-Południe",
+    "phone": "+48 501 513 896",
+    "website": "https://www.glamluna.pl",
+    "services": [
+      "Toning",
+      "Hair Mask",
+      "Haircut",
+      "Scalp Treatment"
+    ],
+    "priceRange": "$$$",
+    "rating": 3.5,
+    "reviewCount": 332
+  },
+  {
+    "id": 20,
+    "name": "Beauty Orla",
+    "address": "ul. Francuska 10, Warsaw",
+    "district": "Praga-Południe",
+    "phone": "+48 48 998 913",
+    "website": null,
+    "services": [
+      "Balayage",
+      "Facial",
+      "Keratin Treatment",
+      "Coloring",
+      "Haircut",
+      "Hair Extensions"
+    ],
+    "priceRange": "$$$",
+    "rating": 3.8,
+    "reviewCount": 169
+  },
+  {
+    "id": 21,
+    "name": "Studio Ivy",
+    "address": "ul. Wiatraczna 113, Warsaw",
+    "district": "Praga-Południe",
+    "phone": "+48 501 535 686",
+    "website": "https://www.studioivy.pl",
+    "services": [
+      "Makeup",
+      "Balayage",
+      "Toning",
+      "Highlights",
+      "Pedicure"
+    ],
+    "priceRange": "$",
+    "rating": 4.6,
+    "reviewCount": 275
+  },
+  {
+    "id": 22,
+    "name": "Look Halo",
+    "address": "ul. Francuska 46, Warsaw",
+    "district": "Praga-Południe",
+    "phone": "+48 502 529 074",
+    "website": "https://www.lookhalo.pl",
+    "services": [
+      "Toning",
+      "Waxing",
+      "Manicure",
+      "Eyelash Extensions",
+      "Balayage",
+      "Eyebrow Shaping",
+      "Gel Nails",
+      "Facial"
+    ],
+    "priceRange": "$",
+    "rating": 3.6,
+    "reviewCount": 328
+  },
+  {
+    "id": 23,
+    "name": "Style Opal",
+    "address": "ul. Grochowska 120, Warsaw",
+    "district": "Praga-Południe",
+    "phone": "+48 48 717 008",
+    "website": "https://www.styleopal.pl",
+    "services": [
+      "Toning",
+      "Keratin Treatment",
+      "Hair Mask",
+      "Pedicure",
+      "Facial",
+      "Eyebrow Shaping",
+      "Acrylic Nails",
+      "Manicure"
+    ],
+    "priceRange": "$$$",
+    "rating": 3.6,
+    "reviewCount": 193
+  },
+  {
+    "id": 24,
+    "name": "Club Aura",
+    "address": "ul. Elekcyjna 97, Warsaw",
+    "district": "Wola",
+    "phone": "+48 48 482 437",
+    "website": "https://www.clubaura.pl",
+    "services": [
+      "Makeup",
+      "Haircut",
+      "Beard Trim",
+      "Hair Mask",
+      "Coloring",
+      "Pedicure",
+      "Waxing"
+    ],
+    "priceRange": "$",
+    "rating": 4.6,
+    "reviewCount": 438
+  },
+  {
+    "id": 25,
+    "name": "Art Curve",
+    "address": "ul. Płocka 11, Warsaw",
+    "district": "Wola",
+    "phone": "+48 503 786 150",
+    "website": null,
+    "services": [
+      "Eyebrow Shaping",
+      "Keratin Treatment",
+      "Manicure",
+      "Haircut",
+      "Blow Dry",
+      "Coloring",
+      "Waxing"
+    ],
+    "priceRange": "$$$",
+    "rating": 4,
+    "reviewCount": 125
+  },
+  {
+    "id": 26,
+    "name": "Beauty Dune",
+    "address": "ul. Kasprzaka 17, Warsaw",
+    "district": "Wola",
+    "phone": "+48 501 808 316",
+    "website": null,
+    "services": [
+      "Hair Mask",
+      "Beard Trim",
+      "Scalp Treatment",
+      "Balayage",
+      "Highlights",
+      "Blow Dry"
+    ],
+    "priceRange": "$",
+    "rating": 3.6,
+    "reviewCount": 139
+  },
+  {
+    "id": 27,
+    "name": "Salon Luxe",
+    "address": "ul. Elekcyjna 71, Warsaw",
+    "district": "Wola",
+    "phone": "+48 501 298 071",
+    "website": null,
+    "services": [
+      "Eyelash Extensions",
+      "Haircut",
+      "Waxing",
+      "Beard Trim"
+    ],
+    "priceRange": "$",
+    "rating": 4.8,
+    "reviewCount": 85
+  },
+  {
+    "id": 28,
+    "name": "Style Ivy",
+    "address": "ul. Kasprzaka 54, Warsaw",
+    "district": "Wola",
+    "phone": "+48 505 173 705",
+    "website": "https://www.styleivy.pl",
+    "services": [
+      "Eyelash Extensions",
+      "Waxing",
+      "Balayage",
+      "Eyebrow Shaping",
+      "Hair Mask",
+      "Makeup",
+      "Coloring",
+      "Toning"
+    ],
+    "priceRange": "$$",
+    "rating": 4.3,
+    "reviewCount": 115
+  },
+  {
+    "id": 29,
+    "name": "Look Celeste",
+    "address": "ul. Kasprzaka 67, Warsaw",
+    "district": "Wola",
+    "phone": "+48 502 614 915",
+    "website": null,
+    "services": [
+      "Hair Mask",
+      "Balayage",
+      "Toning",
+      "Eyebrow Shaping",
+      "Gel Nails",
+      "Acrylic Nails"
+    ],
+    "priceRange": "$$",
+    "rating": 4.1,
+    "reviewCount": 220
+  },
+  {
+    "id": 30,
+    "name": "Hair Ivy",
+    "address": "ul. Młynarska 61, Warsaw",
+    "district": "Wola",
+    "phone": "+48 500 669 129",
+    "website": "https://www.hairivy.pl",
+    "services": [
+      "Eyelash Extensions",
+      "Coloring",
+      "Manicure",
+      "Eyebrow Shaping",
+      "Scalp Treatment",
+      "Beard Trim",
+      "Hair Extensions",
+      "Hair Mask"
+    ],
+    "priceRange": "$$",
+    "rating": 4.8,
+    "reviewCount": 27
+  },
+  {
+    "id": 31,
+    "name": "Salon Vivid",
+    "address": "ul. Głębocka 70, Warsaw",
+    "district": "Białołęka",
+    "phone": "+48 503 538 345",
+    "website": "https://www.salonvivid.pl",
+    "services": [
+      "Manicure",
+      "Gel Nails",
+      "Blow Dry",
+      "Eyelash Extensions",
+      "Haircut",
+      "Coloring"
+    ],
+    "priceRange": "$",
+    "rating": 4.7,
+    "reviewCount": 88
+  },
+  {
+    "id": 32,
+    "name": "Hair Noor",
+    "address": "ul. Skarbka z Gór 75, Warsaw",
+    "district": "Białołęka",
+    "phone": "+48 600 968 706",
+    "website": "https://www.hairnoor.pl",
+    "services": [
+      "Waxing",
+      "Beard Trim",
+      "Scalp Treatment",
+      "Haircut",
+      "Pedicure"
+    ],
+    "priceRange": "$$",
+    "rating": 3.5,
+    "reviewCount": 368
+  },
+  {
+    "id": 33,
+    "name": "Salon Echo",
+    "address": "ul. Skarbka z Gór 11, Warsaw",
+    "district": "Białołęka",
+    "phone": "+48 601 501 976",
+    "website": "https://www.salonecho.pl",
+    "services": [
+      "Haircut",
+      "Coloring",
+      "Beard Trim",
+      "Balayage",
+      "Gel Nails",
+      "Pedicure",
+      "Eyelash Extensions",
+      "Makeup"
+    ],
+    "priceRange": "$",
+    "rating": 3.9,
+    "reviewCount": 60
+  },
+  {
+    "id": 34,
+    "name": "Studio Vera",
+    "address": "ul. Głębocka 21, Warsaw",
+    "district": "Białołęka",
+    "phone": "+48 48 255 741",
+    "website": null,
+    "services": [
+      "Manicure",
+      "Makeup",
+      "Haircut",
+      "Pedicure",
+      "Coloring",
+      "Balayage",
+      "Scalp Treatment",
+      "Hair Mask"
+    ],
+    "priceRange": "$$",
+    "rating": 3.6,
+    "reviewCount": 361
+  },
+  {
+    "id": 35,
+    "name": "Look Noor",
+    "address": "ul. Mehoffera 58, Warsaw",
+    "district": "Białołęka",
+    "phone": "+48 504 558 972",
+    "website": null,
+    "services": [
+      "Eyelash Extensions",
+      "Keratin Treatment",
+      "Waxing"
+    ],
+    "priceRange": "$$",
+    "rating": 4.3,
+    "reviewCount": 232
+  },
+  {
+    "id": 36,
+    "name": "Glam Vera",
+    "address": "ul. Mehoffera 44, Warsaw",
+    "district": "Białołęka",
+    "phone": "+48 503 509 117",
+    "website": null,
+    "services": [
+      "Makeup",
+      "Coloring",
+      "Waxing",
+      "Balayage",
+      "Hair Extensions",
+      "Eyebrow Shaping",
+      "Haircut",
+      "Scalp Treatment"
+    ],
+    "priceRange": "$",
+    "rating": 3.7,
+    "reviewCount": 155
+  },
+  {
+    "id": 37,
+    "name": "Style Luna",
+    "address": "ul. Conrada 65, Warsaw",
+    "district": "Bielany",
+    "phone": "+48 504 660 201",
+    "website": null,
+    "services": [
+      "Hair Mask",
+      "Eyelash Extensions",
+      "Highlights",
+      "Balayage",
+      "Beard Trim",
+      "Manicure",
+      "Coloring",
+      "Haircut"
+    ],
+    "priceRange": "$$$",
+    "rating": 3.6,
+    "reviewCount": 97
+  },
+  {
+    "id": 38,
+    "name": "Art Bliss",
+    "address": "ul. Wólczyńska 97, Warsaw",
+    "district": "Bielany",
+    "phone": "+48 600 435 753",
+    "website": "https://www.artbliss.pl",
+    "services": [
+      "Eyebrow Shaping",
+      "Balayage",
+      "Hair Mask",
+      "Toning",
+      "Keratin Treatment"
+    ],
+    "priceRange": "$",
+    "rating": 4.9,
+    "reviewCount": 159
+  },
+  {
+    "id": 39,
+    "name": "Art Pearl",
+    "address": "ul. Słowackiego 56, Warsaw",
+    "district": "Bielany",
+    "phone": "+48 501 249 091",
+    "website": "https://www.artpearl.pl",
+    "services": [
+      "Pedicure",
+      "Scalp Treatment",
+      "Haircut",
+      "Beard Trim",
+      "Makeup",
+      "Eyebrow Shaping",
+      "Hair Mask",
+      "Keratin Treatment"
+    ],
+    "priceRange": "$$",
+    "rating": 4.1,
+    "reviewCount": 333
+  },
+  {
+    "id": 40,
+    "name": "Art Chic",
+    "address": "ul. Słowackiego 4, Warsaw",
+    "district": "Bielany",
+    "phone": "+48 501 195 991",
+    "website": null,
+    "services": [
+      "Balayage",
+      "Eyelash Extensions",
+      "Beard Trim",
+      "Hair Extensions",
+      "Acrylic Nails",
+      "Manicure",
+      "Waxing"
+    ],
+    "priceRange": "$$",
+    "rating": 3.7,
+    "reviewCount": 409
+  },
+  {
+    "id": 41,
+    "name": "Glam Aura",
+    "address": "ul. Reymonta 58, Warsaw",
+    "district": "Bielany",
+    "phone": "+48 602 622 082",
+    "website": "https://www.glamaura.pl",
+    "services": [
+      "Blow Dry",
+      "Hair Mask",
+      "Highlights",
+      "Waxing",
+      "Scalp Treatment",
+      "Eyebrow Shaping",
+      "Pedicure",
+      "Acrylic Nails"
+    ],
+    "priceRange": "$$$",
+    "rating": 4.2,
+    "reviewCount": 324
+  },
+  {
+    "id": 42,
+    "name": "Atelier Moda",
+    "address": "ul. Conrada 28, Warsaw",
+    "district": "Bielany",
+    "phone": "+48 502 119 222",
+    "website": "https://www.ateliermoda.pl",
+    "services": [
+      "Waxing",
+      "Pedicure",
+      "Blow Dry",
+      "Manicure",
+      "Facial"
+    ],
+    "priceRange": "$",
+    "rating": 4.9,
+    "reviewCount": 253
+  },
+  {
+    "id": 43,
+    "name": "Look Vera",
+    "address": "ul. Wólczyńska 24, Warsaw",
+    "district": "Bielany",
+    "phone": "+48 502 316 019",
+    "website": "https://www.lookvera.pl",
+    "services": [
+      "Facial",
+      "Beard Trim",
+      "Hair Mask",
+      "Hair Extensions",
+      "Balayage",
+      "Highlights"
+    ],
+    "priceRange": "$",
+    "rating": 4.3,
+    "reviewCount": 13
+  },
+  {
+    "id": 44,
+    "name": "Studio Orla",
+    "address": "ul. Conrada 70, Warsaw",
+    "district": "Bielany",
+    "phone": "+48 501 650 164",
+    "website": "https://www.studioorla.pl",
+    "services": [
+      "Eyebrow Shaping",
+      "Hair Mask",
+      "Pedicure",
+      "Waxing",
+      "Scalp Treatment",
+      "Manicure",
+      "Haircut"
+    ],
+    "priceRange": "$",
+    "rating": 3.4,
+    "reviewCount": 6
+  },
+  {
+    "id": 45,
+    "name": "Club Mira",
+    "address": "ul. Komisji Edukacji Narodowej 26, Warsaw",
+    "district": "Ursynów",
+    "phone": "+48 502 604 550",
+    "website": null,
+    "services": [
+      "Eyebrow Shaping",
+      "Highlights",
+      "Eyelash Extensions",
+      "Blow Dry",
+      "Makeup",
+      "Coloring",
+      "Facial",
+      "Hair Extensions"
+    ],
+    "priceRange": "$$$",
+    "rating": 3.7,
+    "reviewCount": 271
+  },
+  {
+    "id": 46,
+    "name": "Glam Orla",
+    "address": "ul. Rosoła 27, Warsaw",
+    "district": "Ursynów",
+    "phone": "+48 502 148 477",
+    "website": null,
+    "services": [
+      "Haircut",
+      "Toning",
+      "Scalp Treatment",
+      "Coloring",
+      "Manicure"
+    ],
+    "priceRange": "$$",
+    "rating": 4.5,
+    "reviewCount": 273
+  },
+  {
+    "id": 47,
+    "name": "Art Pixi",
+    "address": "ul. Mangalia 36, Warsaw",
+    "district": "Ursynów",
+    "phone": "+48 505 343 815",
+    "website": null,
+    "services": [
+      "Coloring",
+      "Gel Nails",
+      "Waxing",
+      "Keratin Treatment",
+      "Makeup"
+    ],
+    "priceRange": "$$",
+    "rating": 4.9,
+    "reviewCount": 336
+  },
+  {
+    "id": 48,
+    "name": "Hair Dune",
+    "address": "ul. Belgradzka 10, Warsaw",
+    "district": "Ursynów",
+    "phone": "+48 504 531 105",
+    "website": null,
+    "services": [
+      "Makeup",
+      "Manicure",
+      "Balayage",
+      "Scalp Treatment",
+      "Coloring",
+      "Eyebrow Shaping",
+      "Hair Mask"
+    ],
+    "priceRange": "$",
+    "rating": 4,
+    "reviewCount": 181
+  },
+  {
+    "id": 49,
+    "name": "Beauty Luxe",
+    "address": "ul. Komisji Edukacji Narodowej 39, Warsaw",
+    "district": "Ursynów",
+    "phone": "+48 48 156 976",
+    "website": null,
+    "services": [
+      "Facial",
+      "Hair Mask",
+      "Manicure"
+    ],
+    "priceRange": "$$$",
+    "rating": 4.2,
+    "reviewCount": 385
+  },
+  {
+    "id": 50,
+    "name": "Club Gold",
+    "address": "ul. Mangalia 73, Warsaw",
+    "district": "Ursynów",
+    "phone": "+48 48 133 093",
+    "website": null,
+    "services": [
+      "Beard Trim",
+      "Haircut",
+      "Toning",
+      "Keratin Treatment",
+      "Waxing"
+    ],
+    "priceRange": "$$",
+    "rating": 4.2,
+    "reviewCount": 105
+  },
+  {
+    "id": 51,
+    "name": "Glam Moda",
+    "address": "ul. Radiowa 68, Warsaw",
+    "district": "Bemowo",
+    "phone": "+48 502 914 131",
+    "website": null,
+    "services": [
+      "Highlights",
+      "Scalp Treatment",
+      "Waxing",
+      "Toning",
+      "Pedicure",
+      "Eyelash Extensions"
+    ],
+    "priceRange": "$$$",
+    "rating": 4.6,
+    "reviewCount": 469
+  },
+  {
+    "id": 52,
+    "name": "Glam Bella",
+    "address": "ul. Górczewska 10, Warsaw",
+    "district": "Bemowo",
+    "phone": "+48 505 521 630",
+    "website": null,
+    "services": [
+      "Highlights",
+      "Beard Trim",
+      "Makeup",
+      "Balayage"
+    ],
+    "priceRange": "$$$",
+    "rating": 4.7,
+    "reviewCount": 107
+  },
+  {
+    "id": 53,
+    "name": "Salon Fresh",
+    "address": "ul. Batalionów Chłopskich 63, Warsaw",
+    "district": "Bemowo",
+    "phone": "+48 500 350 570",
+    "website": null,
+    "services": [
+      "Makeup",
+      "Hair Extensions",
+      "Balayage",
+      "Gel Nails"
+    ],
+    "priceRange": "$$$",
+    "rating": 4.1,
+    "reviewCount": 317
+  },
+  {
+    "id": 54,
+    "name": "Look Kali",
+    "address": "ul. Lazurowa 67, Warsaw",
+    "district": "Bemowo",
+    "phone": "+48 502 872 168",
+    "website": null,
+    "services": [
+      "Scalp Treatment",
+      "Eyebrow Shaping",
+      "Waxing"
+    ],
+    "priceRange": "$$",
+    "rating": 4.8,
+    "reviewCount": 135
+  },
+  {
+    "id": 55,
+    "name": "Studio Halo",
+    "address": "ul. Połczyńska 84, Warsaw",
+    "district": "Bemowo",
+    "phone": "+48 601 887 438",
+    "website": null,
+    "services": [
+      "Eyebrow Shaping",
+      "Balayage",
+      "Acrylic Nails"
+    ],
+    "priceRange": "$",
+    "rating": 4.6,
+    "reviewCount": 402
+  },
+  {
+    "id": 56,
+    "name": "Salon Jade",
+    "address": "ul. Górczewska 33, Warsaw",
+    "district": "Bemowo",
+    "phone": "+48 505 978 157",
+    "website": null,
+    "services": [
+      "Hair Extensions",
+      "Haircut",
+      "Blow Dry",
+      "Waxing",
+      "Manicure",
+      "Beard Trim"
+    ],
+    "priceRange": "$$$",
+    "rating": 4,
+    "reviewCount": 425
+  },
+  {
+    "id": 57,
+    "name": "Hair Bold",
+    "address": "ul. Malborska 75, Warsaw",
+    "district": "Targówek",
+    "phone": "+48 601 820 247",
+    "website": "https://www.hairbold.pl",
+    "services": [
+      "Keratin Treatment",
+      "Makeup",
+      "Toning"
+    ],
+    "priceRange": "$",
+    "rating": 4.3,
+    "reviewCount": 461
+  },
+  {
+    "id": 58,
+    "name": "Beauty Opal",
+    "address": "ul. Pratulińska 59, Warsaw",
+    "district": "Targówek",
+    "phone": "+48 48 932 735",
+    "website": null,
+    "services": [
+      "Balayage",
+      "Eyelash Extensions",
+      "Highlights"
+    ],
+    "priceRange": "$$",
+    "rating": 4.2,
+    "reviewCount": 55
+  },
+  {
+    "id": 59,
+    "name": "Studio Nova",
+    "address": "ul. Pratulińska 56, Warsaw",
+    "district": "Targówek",
+    "phone": "+48 503 246 398",
+    "website": null,
+    "services": [
+      "Waxing",
+      "Hair Extensions",
+      "Beard Trim",
+      "Facial"
+    ],
+    "priceRange": "$$$",
+    "rating": 4.3,
+    "reviewCount": 440
+  },
+  {
+    "id": 60,
+    "name": "Salon Celeste",
+    "address": "ul. Zamiejska 64, Warsaw",
+    "district": "Targówek",
+    "phone": "+48 505 463 652",
+    "website": null,
+    "services": [
+      "Haircut",
+      "Coloring",
+      "Waxing",
+      "Eyebrow Shaping",
+      "Acrylic Nails",
+      "Hair Mask",
+      "Gel Nails",
+      "Highlights"
+    ],
+    "priceRange": "$$",
+    "rating": 3.9,
+    "reviewCount": 294
+  },
+  {
+    "id": 61,
+    "name": "Glam Pearl",
+    "address": "ul. Zamiejska 66, Warsaw",
+    "district": "Targówek",
+    "phone": "+48 504 833 690",
+    "website": "https://www.glampearl.pl",
+    "services": [
+      "Toning",
+      "Hair Mask",
+      "Eyelash Extensions",
+      "Scalp Treatment",
+      "Manicure",
+      "Pedicure",
+      "Makeup",
+      "Hair Extensions"
+    ],
+    "priceRange": "$",
+    "rating": 3.5,
+    "reviewCount": 124
+  },
+  {
+    "id": 62,
+    "name": "Art Shine",
+    "address": "ul. Pratulińska 58, Warsaw",
+    "district": "Targówek",
+    "phone": "+48 502 653 571",
+    "website": null,
+    "services": [
+      "Waxing",
+      "Makeup",
+      "Balayage",
+      "Blow Dry",
+      "Beard Trim",
+      "Toning"
+    ],
+    "priceRange": "$",
+    "rating": 4.7,
+    "reviewCount": 332
+  },
+  {
+    "id": 63,
+    "name": "Glam Noor",
+    "address": "ul. Zamiejska 59, Warsaw",
+    "district": "Targówek",
+    "phone": "+48 505 410 260",
+    "website": "https://www.glamnoor.pl",
+    "services": [
+      "Manicure",
+      "Haircut",
+      "Coloring",
+      "Highlights",
+      "Toning",
+      "Eyelash Extensions",
+      "Balayage",
+      "Facial"
+    ],
+    "priceRange": "$$$",
+    "rating": 4.2,
+    "reviewCount": 56
+  },
+  {
+    "id": 64,
+    "name": "Glam Coral",
+    "address": "ul. Kondratowicza 119, Warsaw",
+    "district": "Targówek",
+    "phone": "+48 600 272 252",
+    "website": null,
+    "services": [
+      "Scalp Treatment",
+      "Pedicure",
+      "Haircut",
+      "Coloring",
+      "Hair Extensions",
+      "Toning",
+      "Eyelash Extensions",
+      "Gel Nails"
+    ],
+    "priceRange": "$",
+    "rating": 3.7,
+    "reviewCount": 29
+  },
+  {
+    "id": 65,
+    "name": "Atelier Aura",
+    "address": "ul. Malborska 78, Warsaw",
+    "district": "Targówek",
+    "phone": "+48 505 818 846",
+    "website": "https://www.atelieraura.pl",
+    "services": [
+      "Haircut",
+      "Manicure",
+      "Scalp Treatment",
+      "Blow Dry",
+      "Pedicure",
+      "Coloring",
+      "Toning",
+      "Beard Trim"
+    ],
+    "priceRange": "$$$",
+    "rating": 4.6,
+    "reviewCount": 336
+  },
+  {
+    "id": 66,
+    "name": "Club Kali",
+    "address": "ul. Barska 94, Warsaw",
+    "district": "Ochota",
+    "phone": "+48 504 187 542",
+    "website": null,
+    "services": [
+      "Blow Dry",
+      "Makeup",
+      "Keratin Treatment",
+      "Balayage",
+      "Hair Mask",
+      "Facial",
+      "Beard Trim"
+    ],
+    "priceRange": "$$$",
+    "rating": 3.6,
+    "reviewCount": 253
+  },
+  {
+    "id": 67,
+    "name": "Glam Muse",
+    "address": "ul. Szczęśliwicka 103, Warsaw",
+    "district": "Ochota",
+    "phone": "+48 501 490 506",
+    "website": null,
+    "services": [
+      "Balayage",
+      "Beard Trim",
+      "Highlights",
+      "Acrylic Nails",
+      "Makeup",
+      "Haircut"
+    ],
+    "priceRange": "$$$",
+    "rating": 3.8,
+    "reviewCount": 370
+  },
+  {
+    "id": 68,
+    "name": "Hair Lux",
+    "address": "ul. Kopińska 51, Warsaw",
+    "district": "Ochota",
+    "phone": "+48 502 184 763",
+    "website": "https://www.hairlux.pl",
+    "services": [
+      "Scalp Treatment",
+      "Waxing",
+      "Haircut",
+      "Facial",
+      "Coloring",
+      "Highlights"
+    ],
+    "priceRange": "$$$",
+    "rating": 4.9,
+    "reviewCount": 445
+  },
+  {
+    "id": 69,
+    "name": "Atelier Curve",
+    "address": "ul. Barska 4, Warsaw",
+    "district": "Ochota",
+    "phone": "+48 602 315 209",
+    "website": "https://www.ateliercurve.pl",
+    "services": [
+      "Haircut",
+      "Makeup",
+      "Facial",
+      "Blow Dry",
+      "Hair Extensions"
+    ],
+    "priceRange": "$$",
+    "rating": 4.2,
+    "reviewCount": 260
+  },
+  {
+    "id": 70,
+    "name": "Hair Zen",
+    "address": "ul. Kopińska 60, Warsaw",
+    "district": "Ochota",
+    "phone": "+48 501 658 401",
+    "website": "https://www.hairzen.pl",
+    "services": [
+      "Hair Extensions",
+      "Keratin Treatment",
+      "Beard Trim",
+      "Makeup",
+      "Facial",
+      "Blow Dry"
+    ],
+    "priceRange": "$$",
+    "rating": 3.5,
+    "reviewCount": 122
+  },
+  {
+    "id": 71,
+    "name": "Studio Jade",
+    "address": "ul. Barska 29, Warsaw",
+    "district": "Ochota",
+    "phone": "+48 504 613 585",
+    "website": null,
+    "services": [
+      "Haircut",
+      "Pedicure",
+      "Coloring",
+      "Manicure",
+      "Beard Trim",
+      "Highlights",
+      "Hair Mask"
+    ],
+    "priceRange": "$",
+    "rating": 4.3,
+    "reviewCount": 354
+  },
+  {
+    "id": 72,
+    "name": "Beauty Vera",
+    "address": "ul. Śmiała 96, Warsaw",
+    "district": "Żoliborz",
+    "phone": "+48 600 232 339",
+    "website": null,
+    "services": [
+      "Scalp Treatment",
+      "Makeup",
+      "Hair Mask",
+      "Manicure",
+      "Facial",
+      "Coloring",
+      "Eyebrow Shaping",
+      "Haircut"
+    ],
+    "priceRange": "$$$",
+    "rating": 4.3,
+    "reviewCount": 301
+  },
+  {
+    "id": 73,
+    "name": "Glam Chic",
+    "address": "ul. Krasińskiego 88, Warsaw",
+    "district": "Żoliborz",
+    "phone": "+48 601 120 024",
+    "website": null,
+    "services": [
+      "Facial",
+      "Haircut",
+      "Scalp Treatment"
+    ],
+    "priceRange": "$$$",
+    "rating": 4.3,
+    "reviewCount": 414
+  },
+  {
+    "id": 74,
+    "name": "Studio Kali",
+    "address": "ul. Mickiewicza 100, Warsaw",
+    "district": "Żoliborz",
+    "phone": "+48 602 851 998",
+    "website": null,
+    "services": [
+      "Eyebrow Shaping",
+      "Hair Extensions",
+      "Facial",
+      "Toning",
+      "Haircut",
+      "Waxing",
+      "Keratin Treatment",
+      "Hair Mask"
+    ],
+    "priceRange": "$$$",
+    "rating": 4.6,
+    "reviewCount": 70
+  },
+  {
+    "id": 75,
+    "name": "Glam Pixi",
+    "address": "ul. Śmiała 37, Warsaw",
+    "district": "Żoliborz",
+    "phone": "+48 48 140 547",
+    "website": null,
+    "services": [
+      "Makeup",
+      "Toning",
+      "Gel Nails",
+      "Blow Dry",
+      "Hair Mask",
+      "Hair Extensions",
+      "Keratin Treatment",
+      "Balayage"
+    ],
+    "priceRange": "$",
+    "rating": 3.8,
+    "reviewCount": 246
+  },
+  {
+    "id": 76,
+    "name": "Hair Bella",
+    "address": "ul. Mickiewicza 71, Warsaw",
+    "district": "Żoliborz",
+    "phone": "+48 505 647 715",
+    "website": "https://www.hairbella.pl",
+    "services": [
+      "Highlights",
+      "Toning",
+      "Coloring"
+    ],
+    "priceRange": "$$$",
+    "rating": 4.3,
+    "reviewCount": 166
+  },
+  {
+    "id": 77,
+    "name": "Salon Ruby",
+    "address": "ul. Krasińskiego 9, Warsaw",
+    "district": "Żoliborz",
+    "phone": "+48 500 322 580",
+    "website": "https://www.salonruby.pl",
+    "services": [
+      "Gel Nails",
+      "Beard Trim",
+      "Manicure",
+      "Blow Dry",
+      "Pedicure",
+      "Keratin Treatment",
+      "Balayage"
+    ],
+    "priceRange": "$$$",
+    "rating": 4.3,
+    "reviewCount": 179
+  },
+  {
+    "id": 78,
+    "name": "Glam Pure",
+    "address": "ul. Brzeska 84, Warsaw",
+    "district": "Praga-Północ",
+    "phone": "+48 602 434 812",
+    "website": null,
+    "services": [
+      "Hair Extensions",
+      "Highlights",
+      "Makeup",
+      "Coloring"
+    ],
+    "priceRange": "$$$",
+    "rating": 4.3,
+    "reviewCount": 208
+  },
+  {
+    "id": 79,
+    "name": "Studio Zen",
+    "address": "ul. Targowa 42, Warsaw",
+    "district": "Praga-Północ",
+    "phone": "+48 48 277 566",
+    "website": null,
+    "services": [
+      "Acrylic Nails",
+      "Eyelash Extensions",
+      "Eyebrow Shaping"
+    ],
+    "priceRange": "$",
+    "rating": 4.9,
+    "reviewCount": 465
+  },
+  {
+    "id": 80,
+    "name": "Club Muse",
+    "address": "ul. Ząbkowska 60, Warsaw",
+    "district": "Praga-Północ",
+    "phone": "+48 503 342 534",
+    "website": "https://www.clubmuse.pl",
+    "services": [
+      "Facial",
+      "Hair Extensions",
+      "Scalp Treatment",
+      "Haircut"
+    ],
+    "priceRange": "$$",
+    "rating": 4.9,
+    "reviewCount": 350
+  },
+  {
+    "id": 81,
+    "name": "Style Curve",
+    "address": "ul. Brzeska 41, Warsaw",
+    "district": "Praga-Północ",
+    "phone": "+48 502 196 425",
+    "website": null,
+    "services": [
+      "Eyebrow Shaping",
+      "Haircut",
+      "Coloring",
+      "Toning",
+      "Pedicure",
+      "Hair Extensions"
+    ],
+    "priceRange": "$",
+    "rating": 3.6,
+    "reviewCount": 382
+  },
+  {
+    "id": 82,
+    "name": "Look Flair",
+    "address": "ul. 11 Listopada 114, Warsaw",
+    "district": "Praga-Północ",
+    "phone": "+48 48 899 063",
+    "website": "https://www.lookflair.pl",
+    "services": [
+      "Hair Mask",
+      "Facial",
+      "Haircut",
+      "Hair Extensions",
+      "Waxing",
+      "Acrylic Nails",
+      "Manicure"
+    ],
+    "priceRange": "$$",
+    "rating": 4.5,
+    "reviewCount": 36
+  },
+  {
+    "id": 83,
+    "name": "Atelier Tara",
+    "address": "ul. Ząbkowska 76, Warsaw",
+    "district": "Praga-Północ",
+    "phone": "+48 504 441 058",
+    "website": null,
+    "services": [
+      "Balayage",
+      "Blow Dry",
+      "Eyebrow Shaping",
+      "Acrylic Nails"
+    ],
+    "priceRange": "$$$",
+    "rating": 4.2,
+    "reviewCount": 316
+  },
+  {
+    "id": 84,
+    "name": "Atelier Rose",
+    "address": "ul. 11 Listopada 32, Warsaw",
+    "district": "Praga-Północ",
+    "phone": "+48 500 655 984",
+    "website": "https://www.atelierrose.pl",
+    "services": [
+      "Makeup",
+      "Acrylic Nails",
+      "Pedicure",
+      "Waxing",
+      "Haircut",
+      "Manicure",
+      "Eyelash Extensions",
+      "Gel Nails"
+    ],
+    "priceRange": "$$$",
+    "rating": 4.5,
+    "reviewCount": 278
+  },
+  {
+    "id": 85,
+    "name": "Club Flair",
+    "address": "ul. Ząbkowska 54, Warsaw",
+    "district": "Praga-Północ",
+    "phone": "+48 601 256 799",
+    "website": "https://www.clubflair.pl",
+    "services": [
+      "Makeup",
+      "Facial",
+      "Keratin Treatment",
+      "Hair Mask",
+      "Balayage"
+    ],
+    "priceRange": "$$$",
+    "rating": 3.8,
+    "reviewCount": 215
+  },
+  {
+    "id": 86,
+    "name": "Studio Rose",
+    "address": "ul. Inżynierska 6, Warsaw",
+    "district": "Praga-Północ",
+    "phone": "+48 601 826 271",
+    "website": null,
+    "services": [
+      "Makeup",
+      "Toning",
+      "Facial",
+      "Balayage",
+      "Manicure",
+      "Pedicure"
+    ],
+    "priceRange": "$$",
+    "rating": 4.5,
+    "reviewCount": 262
+  },
+  {
+    "id": 87,
+    "name": "Style Noor",
+    "address": "ul. Przyczółkowa 35, Warsaw",
+    "district": "Wilanów",
+    "phone": "+48 500 682 541",
+    "website": "https://www.stylenoor.pl",
+    "services": [
+      "Manicure",
+      "Eyelash Extensions",
+      "Coloring",
+      "Pedicure",
+      "Gel Nails",
+      "Waxing",
+      "Beard Trim",
+      "Eyebrow Shaping"
+    ],
+    "priceRange": "$",
+    "rating": 4.9,
+    "reviewCount": 246
+  },
+  {
+    "id": 88,
+    "name": "Club Noor",
+    "address": "ul. Klimczaka 9, Warsaw",
+    "district": "Wilanów",
+    "phone": "+48 601 750 163",
+    "website": "https://www.clubnoor.pl",
+    "services": [
+      "Hair Mask",
+      "Haircut",
+      "Scalp Treatment",
+      "Toning",
+      "Eyelash Extensions",
+      "Keratin Treatment"
+    ],
+    "priceRange": "$",
+    "rating": 4.6,
+    "reviewCount": 398
+  },
+  {
+    "id": 89,
+    "name": "Salon Curve",
+    "address": "ul. Przyczółkowa 101, Warsaw",
+    "district": "Wilanów",
+    "phone": "+48 500 123 498",
+    "website": null,
+    "services": [
+      "Eyebrow Shaping",
+      "Haircut",
+      "Toning",
+      "Gel Nails",
+      "Acrylic Nails",
+      "Manicure",
+      "Keratin Treatment",
+      "Hair Mask"
+    ],
+    "priceRange": "$",
+    "rating": 3.5,
+    "reviewCount": 250
+  },
+  {
+    "id": 90,
+    "name": "Art Opal",
+    "address": "ul. Przyczółkowa 83, Warsaw",
+    "district": "Wilanów",
+    "phone": "+48 503 606 426",
+    "website": null,
+    "services": [
+      "Balayage",
+      "Pedicure",
+      "Haircut"
+    ],
+    "priceRange": "$",
+    "rating": 4.4,
+    "reviewCount": 407
+  },
+  {
+    "id": 91,
+    "name": "Glam Bloom",
+    "address": "ul. Gubinowska 14, Warsaw",
+    "district": "Wilanów",
+    "phone": "+48 601 603 837",
+    "website": "https://www.glambloom.pl",
+    "services": [
+      "Eyebrow Shaping",
+      "Haircut",
+      "Hair Extensions",
+      "Beard Trim",
+      "Makeup",
+      "Acrylic Nails",
+      "Gel Nails"
+    ],
+    "priceRange": "$$$",
+    "rating": 3.9,
+    "reviewCount": 311
+  },
+  {
+    "id": 92,
+    "name": "Style Bella",
+    "address": "ul. Przyczółkowa 9, Warsaw",
+    "district": "Wilanów",
+    "phone": "+48 601 904 746",
+    "website": null,
+    "services": [
+      "Haircut",
+      "Facial",
+      "Pedicure",
+      "Balayage"
+    ],
+    "priceRange": "$$$",
+    "rating": 3.5,
+    "reviewCount": 351
+  },
+  {
+    "id": 93,
+    "name": "Atelier Halo",
+    "address": "ul. Posag 7 Panien 99, Warsaw",
+    "district": "Ursus",
+    "phone": "+48 501 340 063",
+    "website": "https://www.atelierhalo.pl",
+    "services": [
+      "Highlights",
+      "Balayage",
+      "Pedicure",
+      "Makeup"
+    ],
+    "priceRange": "$$",
+    "rating": 4.4,
+    "reviewCount": 73
+  },
+  {
+    "id": 94,
+    "name": "Beauty Amber",
+    "address": "ul. Posag 7 Panien 12, Warsaw",
+    "district": "Ursus",
+    "phone": "+48 48 436 943",
+    "website": "https://www.beautyamber.pl",
+    "services": [
+      "Manicure",
+      "Blow Dry",
+      "Waxing",
+      "Keratin Treatment",
+      "Scalp Treatment",
+      "Balayage"
+    ],
+    "priceRange": "$$$",
+    "rating": 4.7,
+    "reviewCount": 203
+  },
+  {
+    "id": 95,
+    "name": "Art Moda",
+    "address": "ul. Herbu Janina 31, Warsaw",
+    "district": "Ursus",
+    "phone": "+48 601 414 821",
+    "website": null,
+    "services": [
+      "Makeup",
+      "Manicure",
+      "Haircut",
+      "Balayage",
+      "Hair Extensions",
+      "Gel Nails",
+      "Facial"
+    ],
+    "priceRange": "$$$",
+    "rating": 3.8,
+    "reviewCount": 477
+  },
+  {
+    "id": 96,
+    "name": "Glam Rose",
+    "address": "ul. Traktorzystów 33, Warsaw",
+    "district": "Ursus",
+    "phone": "+48 601 311 108",
+    "website": null,
+    "services": [
+      "Toning",
+      "Makeup",
+      "Hair Mask"
+    ],
+    "priceRange": "$",
+    "rating": 4.6,
+    "reviewCount": 111
+  },
+  {
+    "id": 97,
+    "name": "Beauty Nova",
+    "address": "ul. Regulska 68, Warsaw",
+    "district": "Ursus",
+    "phone": "+48 504 835 878",
+    "website": null,
+    "services": [
+      "Manicure",
+      "Highlights",
+      "Haircut",
+      "Eyelash Extensions",
+      "Gel Nails",
+      "Beard Trim"
+    ],
+    "priceRange": "$$",
+    "rating": 4.6,
+    "reviewCount": 371
+  },
+  {
+    "id": 98,
+    "name": "Style Lux",
+    "address": "ul. Regulska 56, Warsaw",
+    "district": "Ursus",
+    "phone": "+48 48 914 554",
+    "website": "https://www.stylelux.pl",
+    "services": [
+      "Waxing",
+      "Makeup",
+      "Blow Dry",
+      "Acrylic Nails",
+      "Highlights",
+      "Pedicure",
+      "Hair Extensions",
+      "Beard Trim"
+    ],
+    "priceRange": "$$$",
+    "rating": 4.8,
+    "reviewCount": 398
+  },
+  {
+    "id": 99,
+    "name": "Studio Muse",
+    "address": "ul. Komandosów 91, Warsaw",
+    "district": "Rembertów",
+    "phone": "+48 502 196 829",
+    "website": "https://www.studiomuse.pl",
+    "services": [
+      "Facial",
+      "Balayage",
+      "Toning",
+      "Pedicure",
+      "Hair Extensions",
+      "Beard Trim",
+      "Gel Nails"
+    ],
+    "priceRange": "$$",
+    "rating": 4.7,
+    "reviewCount": 223
+  },
+  {
+    "id": 100,
+    "name": "Art Silk",
+    "address": "ul. Chełmżyńska 18, Warsaw",
+    "district": "Rembertów",
+    "phone": "+48 503 113 601",
+    "website": null,
+    "services": [
+      "Keratin Treatment",
+      "Hair Extensions",
+      "Pedicure",
+      "Acrylic Nails",
+      "Makeup"
+    ],
+    "priceRange": "$$$",
+    "rating": 4.1,
+    "reviewCount": 455
+  },
+  {
+    "id": 101,
+    "name": "Beauty Flair",
+    "address": "ul. Komandosów 119, Warsaw",
+    "district": "Rembertów",
+    "phone": "+48 502 544 332",
+    "website": "https://www.beautyflair.pl",
+    "services": [
+      "Scalp Treatment",
+      "Eyelash Extensions",
+      "Toning",
+      "Haircut",
+      "Makeup",
+      "Hair Mask",
+      "Coloring"
+    ],
+    "priceRange": "$",
+    "rating": 4.4,
+    "reviewCount": 286
+  },
+  {
+    "id": 102,
+    "name": "Glam Glow",
+    "address": "ul. Marsa 43, Warsaw",
+    "district": "Rembertów",
+    "phone": "+48 503 612 763",
+    "website": "https://www.glamglow.pl",
+    "services": [
+      "Hair Mask",
+      "Hair Extensions",
+      "Keratin Treatment",
+      "Facial",
+      "Makeup",
+      "Beard Trim"
+    ],
+    "priceRange": "$$$",
+    "rating": 4.3,
+    "reviewCount": 292
+  },
+  {
+    "id": 103,
+    "name": "Studio Opal",
+    "address": "ul. Marsa 13, Warsaw",
+    "district": "Rembertów",
+    "phone": "+48 600 150 938",
+    "website": "https://www.studioopal.pl",
+    "services": [
+      "Scalp Treatment",
+      "Beard Trim",
+      "Balayage"
+    ],
+    "priceRange": "$$$",
+    "rating": 3.4,
+    "reviewCount": 83
+  },
+  {
+    "id": 104,
+    "name": "Hair Urban",
+    "address": "ul. Zachodnia 112, Warsaw",
+    "district": "Rembertów",
+    "phone": "+48 601 530 513",
+    "website": "https://www.hairurban.pl",
+    "services": [
+      "Eyebrow Shaping",
+      "Makeup",
+      "Highlights"
+    ],
+    "priceRange": "$$$",
+    "rating": 5,
+    "reviewCount": 363
+  }
+]
